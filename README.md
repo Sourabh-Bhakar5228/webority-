@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🔧 Installation & Setup
+1️⃣ Clone the Repository
 
-## Getting Started
+2️⃣ Install Dependencies
+npm install
 
-First, run the development server:
-
-```bash
+3️⃣ Run Development Server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Your app will run at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🖼️ Technologies Used
 
-## Learn More
+Next.js
 
-To learn more about Next.js, take a look at the following resources:
+React
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Next/Image Optimization
 
-## Deploy on Vercel
+JavaScript (ES6+)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🧪 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+You can deploy easily using:
+
+▶️ Vercel (Recommended)
+
+Go to https://vercel.com
+
+Import your GitHub repo
+
+Deploy instantly
+
+📄 SEO Setup Included
+
+The page includes:
+
+<title>
+
+<meta name="description">
+
+OG tags for social sharing
+
+Favicon support
+
+🤝 Contributing
+
+Pull requests are welcome!
+For major updates, please open an issue to discuss what you want to change.
+
+📝 License
+
+This project is free to use for learning and portfolio purposes.
